@@ -7,7 +7,7 @@ Collection of tips/tricks for addon dev:
 - use /fstack to look at UI frames
 - /tinspect table
 - /dump stuff
-- get BugSack addon (which depends on Bug Grabber) to see bg and load time errors in your code
+- get [BugSack](https://www.curseforge.com/wow/addons/bugsack) addon (which depends on Bug Grabber) to see bg and load time errors in your code
 - https://wow.gamepedia.com/Wowpedia:Interface_customization#Interface_documentation
 - very simple ui/paint/canvas https://github.com/Stanzilla/Align/blob/master/Align/Align.lua
 
