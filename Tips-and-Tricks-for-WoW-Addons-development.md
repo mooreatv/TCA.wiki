@@ -7,7 +7,8 @@ Collection of tips/tricks for addon dev:
 - get [BugSack](https://www.curseforge.com/wow/addons/bugsack) addon (which depends on Bug Grabber) to see bg and load time errors in your code
 - https://wow.gamepedia.com/Wowpedia:Interface_customization#Interface_documentation
 - very simple ui/paint/canvas https://github.com/Stanzilla/Align/blob/master/Align/Align.lua
-or even simpler
-```lua
-/run local f = CreateFrame('Frame', nil, UIParent); f:SetSize(64, 64); f:SetPoint('CENTER'); local t = f:CreateTexture(nil, 'ARTWORK'); t:SetAllPoints(f); t:SetColorTexture(0, 1, 0, 0.5);
-```
+  or even simpler
+  ```lua
+  /run local f = CreateFrame('Frame', nil, UIParent); f:SetSize(64, 64); f:SetPoint('CENTER'); local t = f:CreateTexture(nil, 'ARTWORK'); t:SetAllPoints(f); t:SetColorTexture(0, 1, 0, 0.5);
+  ```
+- https://wowace.gamepedia.com/Coding_Tips
