@@ -12,3 +12,4 @@ Collection of tips/tricks for addon dev:
   /run local f = CreateFrame('Frame', nil, UIParent); f:SetSize(64, 64); f:SetPoint('CENTER'); local t = f:CreateTexture(nil, 'ARTWORK'); t:SetAllPoints(f); t:SetColorTexture(0, 1, 0, 0.5);
   ```
 - https://wowace.gamepedia.com/Coding_Tips
+- BNSendGameData and https://us.battle.net/forums/en/wow/topic/11437004031
