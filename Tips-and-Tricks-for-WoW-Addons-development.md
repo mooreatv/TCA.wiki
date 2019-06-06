@@ -15,3 +15,4 @@ Collection of tips/tricks for addon dev:
 - BNSendGameData and https://us.battle.net/forums/en/wow/topic/11437004031
 - check meta tables https://www.wowinterface.com/forums/showpost.php?p=327036&postcount=6
 - check https://github.com/BigWigsMods/packager
+- https://wow.gamepedia.com/API_debugstack
