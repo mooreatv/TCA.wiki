@@ -17,3 +17,6 @@ Collection of tips/tricks for addon dev:
 - check meta tables https://www.wowinterface.com/forums/showpost.php?p=327036&postcount=6
 - check https://github.com/BigWigsMods/packager
 - https://wow.gamepedia.com/API_debugstack
+
+
+ps: my actual currently worked on addon is https://github.com/mooreatv/DynamicBoxer and lib https://github.com/mooreatv/MoLib TCA will come later but that's where this wiki lives
