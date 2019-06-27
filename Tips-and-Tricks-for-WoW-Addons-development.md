@@ -17,7 +17,7 @@ Collection of tips/tricks for addon dev:
 - check meta tables https://www.wowinterface.com/forums/showpost.php?p=327036&postcount=6
 - check https://github.com/BigWigsMods/packager
 - https://wow.gamepedia.com/API_debugstack
-
+- https://wow.gamepedia.com/GUID
 - Lua for outside of game more wow compatible: https://github.com/cogwheel/lua-wow (idea: make that available with a sandbox, online)
 
 ps: my actual currently worked on addon is https://github.com/mooreatv/DynamicBoxer and lib https://github.com/mooreatv/MoLib TCA will come later but that's where this wiki lives
