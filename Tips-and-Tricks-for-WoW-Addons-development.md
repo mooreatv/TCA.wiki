@@ -19,5 +19,6 @@ Collection of tips/tricks for addon dev:
 - https://wow.gamepedia.com/API_debugstack
 - https://wow.gamepedia.com/GUID
 - Lua for outside of game more wow compatible: https://github.com/cogwheel/lua-wow (idea: make that available with a sandbox, online)
+- automated build/release across more than just curse (aka curse and wow interface, with more features than curse one): https://www.wowinterface.com/forums/showthread.php?t=55801 
 
 ps: my actual currently worked on addon is https://github.com/mooreatv/DynamicBoxer and lib https://github.com/mooreatv/MoLib TCA will come later but that's where this wiki lives
