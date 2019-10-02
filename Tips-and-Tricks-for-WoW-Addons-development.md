@@ -6,6 +6,7 @@ Collection of tips/tricks for addon dev:
 - /dump stuff
 - /etrace event trace
 - get [BugSack](https://www.curseforge.com/wow/addons/bugsack) addon (which depends on Bug Grabber) to see bg and load time errors in your code
+- get [WowLua](https://www.curseforge.com/wow/addons/wowlua) addon to edit/run small spinets in game
 - https://wow.gamepedia.com/Wowpedia:Interface_customization#Interface_documentation
 - very simple ui/paint/canvas https://github.com/Stanzilla/Align/blob/master/Align/Align.lua
   or even simpler
