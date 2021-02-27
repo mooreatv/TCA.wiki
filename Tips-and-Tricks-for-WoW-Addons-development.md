@@ -6,6 +6,7 @@ Collection of tips/tricks for addon dev:
 - /dump stuff
 - /etrace event trace
 - get [BugSack](https://www.curseforge.com/wow/addons/bugsack) addon (which depends on Bug Grabber) to see bg and load time errors in your code
+- Uppload your code to https://www.townlong-yak.com/globe/ (click the blue O) and check for errors (in particular global writes are likely to be bugs where a `local` is missing)
 - get [WowLua](https://www.curseforge.com/wow/addons/wowlua) addon to edit/run small spinets in game
 - https://wow.gamepedia.com/Wowpedia:Interface_customization#Interface_documentation
 - very simple ui/paint/canvas https://github.com/Stanzilla/Align/blob/master/Align/Align.lua
@@ -22,4 +23,4 @@ Collection of tips/tricks for addon dev:
 - Lua for outside of game more wow compatible: https://github.com/cogwheel/lua-wow (idea: make that available with a sandbox, online)
 - automated build/release across more than just curse (aka curse and wow interface, with more features than curse one): https://www.wowinterface.com/forums/showthread.php?t=55801 
 
-ps: my actual currently worked on addon is https://github.com/mooreatv/DynamicBoxer and lib https://github.com/mooreatv/MoLib TCA will come later but that's where this wiki lives
+ps: my actual currently worked on addons are https://www.curseforge.com/members/mooreatv/projects (source on https://github.com/mooreatv/ including my library https://github.com/mooreatv/MoLib). TCA was an early idea but never got around to finish
